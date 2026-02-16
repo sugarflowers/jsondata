@@ -1,0 +1,13 @@
+[package]
+name = "jsondata"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+textreader = { git = "https://github.com/sugarflowers/textreader.git" }
+textwriter = { git = "https://github.com/sugarflowers/textwriter.git" }
+anyhow = "1.0.101"
+serde_json = "1.0.149"
+serde = { version = "1.0.228", features = ["derive"] }
+
+
